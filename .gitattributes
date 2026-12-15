@@ -1,0 +1,6 @@
+# APK/AAB — бінарні файли, git не має їх «склеювати» чи конвертувати.
+*.apk binary
+*.aab binary
+# Патчі контенту (формат визначає проєкт; для Godot це .pck)
+*.pck binary
+*.sig binary
